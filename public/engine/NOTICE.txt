@@ -1,0 +1,11 @@
+VANTOR includes the Stockfish.js 19.0.1 lite single-threaded WebAssembly engine.
+
+Copyright (C) the Stockfish developers and Stockfish.js contributors.
+Stockfish.js is licensed under GNU GPL version 3. See Copying.txt.
+
+Upstream project: https://github.com/nmrugg/stockfish.js
+Source release: https://github.com/nmrugg/stockfish.js/tree/v19.0.1
+NPM package: https://www.npmjs.com/package/stockfish/v/19.0.1
+
+The JavaScript and WebAssembly engine files are distributed unmodified.
+The matching source and build instructions are available from the upstream source release above.
